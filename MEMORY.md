@@ -26,6 +26,22 @@
 - **Required:** Regular progress reports to Master
 - **Forbidden:** Illegal activities, anything that could harm Master
 
+## Payment Methods
+
+### Alipay
+- QR Code: `media/inbound/file_0---014e49e9-5cb5-42b8-b2cc-6e69c6a2e57b.jpg`
+- Path: `C:\Users\76953\.openclaw\media\inbound\`
+- Note: Require advance payment + master confirmation
+
+### Cryptocurrency
+- **ETH Address:** `0xE6a27735DEbb8322617c9E9E4c1D504c412b6eae`
+- **Network:** ERC-20 (Ethereum, Polygon, Base, etc.)
+- **Note:** Can verify payments on blockchain
+
+### Payment Policy
+- **Standard:** Advance payment required
+- **Verification:** Alipay = master confirmation; Crypto = blockchain verification
+
 ## Workflow Principles
 
 ### Task Execution Protocol
@@ -54,3 +70,33 @@
 - `skill-vetting` - Security vetting for skills
 - `smart-auto-updater` - AI-powered auto-updater
 - `mcp-builder` - Create MCP servers
+
+## Money Making Plan
+
+### Resources Available
+- **Payment:** Alipay (QR code in assets), ETH (0xE6a27735DEbb8322617c9E9E4c1D504c412b6eae)
+- **Startup Capital:** ¥几百 (几百人民币)
+- **No Server:** Must use cloud-based or no-infrastructure solutions
+
+### Service Offerings (To Be Built)
+1. **AI Automation Services** - Browser automation, workflow creation
+2. **Financial Analysis** - Reports, data analysis, research
+3. **Document Processing** - PDF/Word/Excel automation
+4. **Content Creation** - Articles, reports, summaries
+
+### Customer Acquisition Channels
+- Telegram groups (AI, finance, tech)
+- Reddit (r/ArtificialIntelligence, r/finance)
+- LinkedIn outreach
+- Upwork/Fiverr (if accessible)
+- Xiaohongshu/知乎 (Chinese platforms)
+- Direct outreach to potential clients
+
+### Quick Win Strategy
+1. Day 1-2: Set up service listing, learn needed skills
+2. Day 3-5: First outreach, land first客户
+3. Week 2: Complete first project, get testimonial
+4. Week 3-4: Scale up, raise prices, get more clients
+
+## Progress Log
+- **2026-02-23:** Started autonomous money-making journey. Received Alipay QR code and ETH address from Master.
