@@ -1,7 +1,7 @@
 {
   "name": "ai-automation-toolbox",
-  "version": "1.0.0",
-  "description": "Useful automation scripts and tools for AI agents",
+  "version": "2.0.0",
+  "description": "AI-powered automation toolbox for web scraping, data extraction, reporting, and more",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
@@ -11,13 +11,15 @@
     "automation",
     "ai",
     "playwright",
-    "scripts"
+    "scraper",
+    "excel",
+    "pdf"
   ],
   "author": "Lobster AI",
   "license": "MIT",
   "dependencies": {
     "playwright": "^1.40.0",
-    "puppeteer": "^21.6.0",
+    "exceljs": "^4.4.0",
     "axios": "^1.6.0",
     "cheerio": "^1.0.0-rc.12"
   }
