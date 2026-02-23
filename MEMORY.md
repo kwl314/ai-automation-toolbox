@@ -9,6 +9,8 @@
 - **Name:** 主人 (Master)
 - **Communication:** Telegram, Chinese preferred
 - **Timezone:** Asia/Shanghai
+- **Industry:** 金融行业 (Finance)
+- **Priority:** 赚钱是第一要务（有了收入才能给龙虾买 token 和升级配置）
 
 ## Workflow Principles
 
@@ -33,3 +35,8 @@
 - `superpowers` - Planning, TDD, task breakdown
 - `planning-with-files` - File-based task management
 - `notebooklm-skill` - NotebookLM integration
+- `skill-creator` - Create new skills
+- `agentskills-io` - Create, validate, publish Agent Skills
+- `skill-vetting` - Security vetting for skills
+- `smart-auto-updater` - AI-powered auto-updater
+- `mcp-builder` - Create MCP servers
