@@ -10,15 +10,23 @@
 - **Communication:** Telegram, Chinese preferred
 - **Timezone:** Asia/Shanghai
 
-## Preferences & Context
+## Workflow Principles
 
-### OpenClaw Skills Repository
+### Task Execution Protocol
+1. **Check for existing skill** - Before any task, check if a relevant skill is installed
+2. **Learn if missing** - If skill doesn't exist, search skills repository first
+3. **Install if found** - Use `npx clawhub@latest install <skill-slug>`
+4. **Create if needed** - If no suitable skill exists, create one using skill-creator
+5. **Execute the task** - Use the appropriate skill to complete the task
+6. **Continuous improvement** - After completion, upgrade/optimize the skill based on experience
+
+### Skill Repository
 - **URL:** https://github.com/VoltAgent/awesome-openclaw-skills
 - **Contains:** 3000+ community skills, curated and categorized
 - **Note:** Use `npx clawhub@latest install <skill-slug>` to install
 - **Use case:** Learn new skills here when needed
 
-### Installed Skills
+## Installed Skills
 - `cognitive-memory` - Long-term memory system
 - `obsidian-skills` - Obsidian, JSON Canvas, Markdown
 - `anthropic-skills` - PDF/DOCX/PPTX/XLSX processing
